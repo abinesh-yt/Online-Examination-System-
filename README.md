@@ -5,7 +5,7 @@
 
 
 # AIM:
-To develop the Online Examination System using Star UML.
+To develop the Online Examination System using Star UML. 
 
 # Problem Statement:
 1.Online Examination System is essential to replace traditional paper-based exams, which are time-consuming, require physical presence, and involve manual evaluation and result processing.
